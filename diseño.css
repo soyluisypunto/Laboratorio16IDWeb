@@ -1,0 +1,37 @@
+body {
+    background-color: white;
+    color: black;
+}
+body.oscuro {
+    background-color: black;
+    color: white;
+}
+#mensaje{
+    color: red;
+}
+#miniaturas img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    margin: 5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+#imagen-principal img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 2px solid #333;
+    margin-bottom: 15px;
+}
+#cuadrado {
+    width: 80px;
+    height: 80px;
+    background: red;
+    position: relative;
+    transition: transform 1s ease;
+}
+
+.mover {
+    transform: translateX(300px);
+}
